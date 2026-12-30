@@ -1,0 +1,28 @@
+# Only code, data and results are tracked. Everything else, including the manuscript, stays local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/NOTICE.md
+!/protocol_v2.md
+!/config.yaml
+!/config_v2.yaml
+!/requirements.txt
+!/requirements_v2.txt
+!/docs/
+!/src/
+!/tests/
+!/experiments/
+!/data/
+!/datasets/
+!/results/
+!/results_gpu/
+!/results_v2/
+!/tables/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Copies of cached vectors; the scripts rebuild them
+/results_v2/ragdefender_*/**/embeddings.npz
+/results_v2/pilot/embeddings.npz
+/results_v2/replicate/embeddings.npz

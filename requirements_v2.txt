@@ -1,0 +1,14 @@
+torch==2.9.1
+transformers==5.17.0
+sentence-transformers==6.1.0
+accelerate==1.16.0
+numpy==2.5.5
+scipy==1.16.2
+scikit-learn==1.8.0
+pandas==3.1.2
+matplotlib==3.11.2
+PyYAML==6.0.3
+tqdm==4.67.1
+pytest==9.2.0
+# RAGDefender 0.3.0 was installed separately with --no-deps from its official repository,
+# commit 33afc14c2c46ecf083e198eeeb075a2d3d637c32

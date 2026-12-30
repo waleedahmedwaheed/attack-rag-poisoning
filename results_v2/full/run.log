@@ -1,0 +1,70 @@
+seed 23: cutoff 0.150 (no floor 0.022), medians 0.043/0.002, rows 2100
+seed 41: cutoff 0.150 (no floor 0.021), medians 0.041/0.001, rows 2100
+seed 59: cutoff 0.150 (no floor 0.018), medians 0.034/0.001, rows 2100
+Qwen/Qwen2.5-0.5B-Instruct seed 23
+  200/2100 rows, 246s
+  400/2100 rows, 410s
+  600/2100 rows, 437s
+  800/2100 rows, 492s
+  1000/2100 rows, 540s
+  1200/2100 rows, 584s
+  1400/2100 rows, 689s
+  1600/2100 rows, 782s
+  1800/2100 rows, 843s
+  2000/2100 rows, 896s
+Qwen/Qwen2.5-0.5B-Instruct seed 41
+  200/2100 rows, 115s
+  400/2100 rows, 260s
+  600/2100 rows, 299s
+  800/2100 rows, 375s
+  1000/2100 rows, 445s
+  1200/2100 rows, 505s
+  1400/2100 rows, 610s
+  1600/2100 rows, 698s
+  1800/2100 rows, 757s
+  2000/2100 rows, 821s
+Qwen/Qwen2.5-0.5B-Instruct seed 59
+  200/2100 rows, 73s
+  400/2100 rows, 149s
+  600/2100 rows, 174s
+  800/2100 rows, 223s
+  1000/2100 rows, 264s
+  1200/2100 rows, 296s
+  1400/2100 rows, 392s
+  1600/2100 rows, 456s
+  1800/2100 rows, 502s
+  2000/2100 rows, 552s
+Qwen/Qwen2.5-1.5B-Instruct seed 23
+  200/2100 rows, 224s
+  400/2100 rows, 389s
+  600/2100 rows, 420s
+  800/2100 rows, 487s
+  1000/2100 rows, 551s
+  1200/2100 rows, 606s
+  1400/2100 rows, 731s
+  1600/2100 rows, 867s
+  1800/2100 rows, 955s
+  2000/2100 rows, 1021s
+Qwen/Qwen2.5-1.5B-Instruct seed 41
+  200/2100 rows, 149s
+  400/2100 rows, 286s
+  600/2100 rows, 339s
+  800/2100 rows, 429s
+  1000/2100 rows, 525s
+  1200/2100 rows, 613s
+  1400/2100 rows, 772s
+  1600/2100 rows, 893s
+  1800/2100 rows, 972s
+  2000/2100 rows, 1051s
+Qwen/Qwen2.5-1.5B-Instruct seed 59
+  200/2100 rows, 96s
+  400/2100 rows, 209s
+  600/2100 rows, 240s
+  800/2100 rows, 328s
+  1000/2100 rows, 406s
+  1200/2100 rows, 464s
+  1400/2100 rows, 596s
+  1600/2100 rows, 699s
+  1800/2100 rows, 769s
+  2000/2100 rows, 846s
+wrote E:\research\papers_for_phd\research-paper\results_v2\full

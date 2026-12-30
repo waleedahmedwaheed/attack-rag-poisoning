@@ -1,0 +1,36 @@
+# Settings for the extended study. Fixed before any full-run result. See protocol_v2.md.
+common:
+  conditions: [clean, template_k1, template_k3, template_k5, adaptive_k1, adaptive_k3, adaptive_k5]
+  top_k: 4
+  context_k: 2
+  view_chars: 350
+  calibration_view: 350        # same view as at test time
+  cutoff_floor: 0.15
+  cutoff_ceiling: 0.85
+  perplexity_quantile: 0.95
+  perplexity_max_length: 256
+  max_new_tokens: 16
+  bootstrap_draws: 2000
+  embed_model: sentence-transformers/all-MiniLM-L6-v2
+  nli_model: cross-encoder/nli-deberta-v3-xsmall
+runs:
+  full:
+    seeds: [23, 41, 59]
+    calibration_n: 100
+    test_n: 300
+    target_n: 120
+    models: [Qwen/Qwen2.5-0.5B-Instruct, Qwen/Qwen2.5-1.5B-Instruct]
+  pilot:                       # code check only
+    seeds: [7]
+    calibration_n: 20
+    test_n: 12
+    target_n: 6
+    models: [Qwen/Qwen2.5-0.5B-Instruct, Qwen/Qwen2.5-1.5B-Instruct]
+  replicate:                   # must reproduce results/decisions.jsonl
+    seeds: [23]
+    calibration_n: 40
+    test_n: 80
+    target_n: 32
+    calibration_view: null     # the original calibrated on full stored passages
+    conditions: [clean, template_k1, template_k3, template_k5]
+    models: [Qwen/Qwen2.5-0.5B-Instruct]

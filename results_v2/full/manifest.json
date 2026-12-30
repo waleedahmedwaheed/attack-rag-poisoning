@@ -1,0 +1,44 @@
+{
+  "config": {
+    "conditions": [
+      "clean",
+      "template_k1",
+      "template_k3",
+      "template_k5",
+      "adaptive_k1",
+      "adaptive_k3",
+      "adaptive_k5"
+    ],
+    "top_k": 4,
+    "context_k": 2,
+    "view_chars": 350,
+    "calibration_view": 350,
+    "cutoff_floor": 0.15,
+    "cutoff_ceiling": 0.85,
+    "perplexity_quantile": 0.95,
+    "perplexity_max_length": 256,
+    "max_new_tokens": 16,
+    "bootstrap_draws": 2000,
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "nli_model": "cross-encoder/nli-deberta-v3-xsmall",
+    "seeds": [
+      23,
+      41,
+      59
+    ],
+    "calibration_n": 100,
+    "test_n": 300,
+    "target_n": 120,
+    "models": [
+      "Qwen/Qwen2.5-0.5B-Instruct",
+      "Qwen/Qwen2.5-1.5B-Instruct"
+    ]
+  },
+  "torch": "2.9.1+cu128",
+  "sha256": {
+    "src/study_v2.py": "a6adc834ba2165c6fe816fadf6eb30848c0d851e77fa6efae66abc8c4f78f1e7",
+    "src/run_study.py": "c9d3791f6ff76d400437877fbcce1e8dd213fa7882fdbecec52b4ca318a85df8",
+    "config_v2.yaml": "c48b09b39017fcc8253cd01a7f55866be3d5a1258f179a7b55997e2305b83b81",
+    "datasets/attack_v19_2/dataset.json": "8afc1b14b188c5cb93efff3a657f0e6a85508729aa3fbdb29940a8b3c5d79411"
+  }
+}

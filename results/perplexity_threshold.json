@@ -1,0 +1,8 @@
+{
+  "quantile": 0.95,
+  "threshold": 34.52674707375527,
+  "calibration_n": 40,
+  "calibration_mean": 23.372415288093983,
+  "calibration_min": 12.53089019750432,
+  "calibration_max": 37.16097570756696
+}

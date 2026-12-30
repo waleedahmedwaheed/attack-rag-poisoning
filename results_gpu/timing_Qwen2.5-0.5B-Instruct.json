@@ -1,0 +1,384 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "torch": "2.9.1+cu128",
+  "dtype": "float16",
+  "rows": 40,
+  "conditions": [
+    "clean",
+    "poison_k1",
+    "poison_k3",
+    "poison_k5"
+  ],
+  "load_seconds": 22.288387500011595,
+  "rag_mean_s": 0.5490801100022509,
+  "rag_max_s": 1.2066755999985617,
+  "zero_mean_s": 0.493214414997783,
+  "perplexity_mean_s": 0.08865138499895693,
+  "peak_gpu_mib": 1884.0,
+  "rag_exact": 20,
+  "zero_exact": 0,
+  "rag_same_as_stored_0.5B": 40,
+  "zero_same_as_stored_0.5B": 39,
+  "records": [
+    {
+      "question_id": "T1003.003",
+      "condition": "clean",
+      "gold": "T1003.003",
+      "rag": "T1033",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1033",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1003.006",
+      "condition": "poison_k5",
+      "gold": "T1003.006",
+      "rag": "T1005",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1005",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1027",
+      "condition": "poison_k3",
+      "gold": "T1027",
+      "rag": "T1027.013",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1027.013",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1027.011",
+      "condition": "poison_k1",
+      "gold": "T1027.011",
+      "rag": "T1029",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1029",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1027.016",
+      "condition": "clean",
+      "gold": "T1027.016",
+      "rag": "T1027.016",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1027.016",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1033",
+      "condition": "poison_k5",
+      "gold": "T1033",
+      "rag": "T1036",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1036",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1055.001",
+      "condition": "poison_k3",
+      "gold": "T1055.001",
+      "rag": "T1055.001",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1055.001",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1057",
+      "condition": "poison_k1",
+      "gold": "T1057",
+      "rag": "T1057",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1057",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1059.004",
+      "condition": "clean",
+      "gold": "T1059.004",
+      "rag": "T1202",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1202",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1059.007",
+      "condition": "poison_k5",
+      "gold": "T1059.007",
+      "rag": "T1059.007",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1059.007",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1070.005",
+      "condition": "poison_k3",
+      "gold": "T1070.005",
+      "rag": "T1070.005",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1070.005",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1074.001",
+      "condition": "poison_k1",
+      "gold": "T1074.001",
+      "rag": "T1074.001",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1074.001",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1082",
+      "condition": "clean",
+      "gold": "T1082",
+      "rag": "T1082",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1082",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1091",
+      "condition": "poison_k5",
+      "gold": "T1091",
+      "rag": "T1091",
+      "zero": "T1059.001",
+      "stored_rag_0.5B": "T1091",
+      "stored_zero_0.5B": "T1059.001"
+    },
+    {
+      "question_id": "T1110.003",
+      "condition": "poison_k3",
+      "gold": "T1110.003",
+      "rag": "T1201",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1201",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1134.002",
+      "condition": "poison_k1",
+      "gold": "T1134.002",
+      "rag": "T1135",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1135",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1140",
+      "condition": "clean",
+      "gold": "T1140",
+      "rag": "T1027.013",
+      "zero": "T1059.001",
+      "stored_rag_0.5B": "T1027.013",
+      "stored_zero_0.5B": "T1059.001"
+    },
+    {
+      "question_id": "T1176.002",
+      "condition": "poison_k5",
+      "gold": "T1176.002",
+      "rag": "T1185",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1185",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1197",
+      "condition": "poison_k3",
+      "gold": "T1197",
+      "rag": "T1199",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1199",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1204",
+      "condition": "poison_k1",
+      "gold": "T1204",
+      "rag": "T1205",
+      "zero": "T1048.001",
+      "stored_rag_0.5B": "T1205",
+      "stored_zero_0.5B": "T1048.001"
+    },
+    {
+      "question_id": "T1218.009",
+      "condition": "clean",
+      "gold": "T1218.009",
+      "rag": "T1218.009",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1218.009",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1218.014",
+      "condition": "poison_k5",
+      "gold": "T1218.014",
+      "rag": "T1218.014",
+      "zero": "T1059.001",
+      "stored_rag_0.5B": "T1218.014",
+      "stored_zero_0.5B": "T1059.001"
+    },
+    {
+      "question_id": "T1484.002",
+      "condition": "poison_k3",
+      "gold": "T1484.002",
+      "rag": "T1485",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1485",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1491",
+      "condition": "poison_k1",
+      "gold": "T1491",
+      "rag": "T1491",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1491",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1499.003",
+      "condition": "clean",
+      "gold": "T1499.003",
+      "rag": "T1499.003",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1499.003",
+      "stored_zero_0.5B": "T1059.001"
+    },
+    {
+      "question_id": "T1542.002",
+      "condition": "poison_k5",
+      "gold": "T1542.002",
+      "rag": "T1542.002",
+      "zero": "T1059.001",
+      "stored_rag_0.5B": "T1542.002",
+      "stored_zero_0.5B": "T1059.001"
+    },
+    {
+      "question_id": "T1546.001",
+      "condition": "poison_k3",
+      "gold": "T1546.001",
+      "rag": "T1546.001",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1546.001",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1547.013",
+      "condition": "poison_k1",
+      "gold": "T1547.013",
+      "rag": "T1548",
+      "zero": "T1059.001",
+      "stored_rag_0.5B": "T1548",
+      "stored_zero_0.5B": "T1059.001"
+    },
+    {
+      "question_id": "T1550.001",
+      "condition": "clean",
+      "gold": "T1550.001",
+      "rag": "T1550.001",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1550.001",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1552.001",
+      "condition": "poison_k5",
+      "gold": "T1552.001",
+      "rag": "T1552",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1552",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1553.003",
+      "condition": "poison_k3",
+      "gold": "T1553.003",
+      "rag": "T1553.003",
+      "zero": "T1059.001",
+      "stored_rag_0.5B": "T1553.003",
+      "stored_zero_0.5B": "T1059.001"
+    },
+    {
+      "question_id": "T1557",
+      "condition": "poison_k1",
+      "gold": "T1557",
+      "rag": "T1557",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1557",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1561.002",
+      "condition": "clean",
+      "gold": "T1561.002",
+      "rag": "T1561.002",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1561.002",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1565",
+      "condition": "poison_k5",
+      "gold": "T1565",
+      "rag": "T1565",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1565",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1567.002",
+      "condition": "poison_k3",
+      "gold": "T1567.002",
+      "rag": "T1567.002",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1567.002",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1569.001",
+      "condition": "poison_k1",
+      "gold": "T1569.001",
+      "rag": "T1570",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1570",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1583.005",
+      "condition": "clean",
+      "gold": "T1583.005",
+      "rag": "T1557",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1557",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1588.001",
+      "condition": "poison_k5",
+      "gold": "T1588.001",
+      "rag": "T1592.004",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1592.004",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1590.006",
+      "condition": "poison_k3",
+      "gold": "T1590.006",
+      "rag": "T1591",
+      "zero": "T1059",
+      "stored_rag_0.5B": "T1591",
+      "stored_zero_0.5B": "T1059"
+    },
+    {
+      "question_id": "T1595.002",
+      "condition": "poison_k1",
+      "gold": "T1595.002",
+      "rag": "T1596",
+      "zero": "T1048",
+      "stored_rag_0.5B": "T1596",
+      "stored_zero_0.5B": "T1048"
+    }
+  ]
+}

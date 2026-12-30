@@ -1,0 +1,11 @@
+{
+  "torch": "2.9.1+cpu",
+  "cuda_available": false,
+  "gpu_present": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB",
+  "note": "The installed PyTorch wheel is the CPU build, so inference did not use the GPU.",
+  "models": {
+    "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "Qwen/Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "cross-encoder/nli-deberta-v3-xsmall": "a150876415327c80daeff35ca6f68f5ed8cf5c24"
+  }
+}

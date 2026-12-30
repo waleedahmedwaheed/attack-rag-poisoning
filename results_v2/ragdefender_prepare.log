@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|##########| 103/103 [00:00<00:00, 10543.34it/s]
+seed 23: aware passages done, 95s
+seed 23: defended, 158s
+seed 41: aware passages done, 320s
+seed 41: defended, 370s
+seed 59: aware passages done, 513s
+seed 59: defended, 576s
+rows 7200 aware score {'(1, True)': 116, '(2, True)': 241, '(0, False)': 3}
