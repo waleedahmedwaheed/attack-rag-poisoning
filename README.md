@@ -47,4 +47,4 @@ Stored generations and scores are reused when present. Install RAGDefender as no
 
 An AI coding assistant, Claude Code (Anthropic), was used to help write, run and check the code of the main
 study and the RAGDefender comparison.
-See `NOTICE.md` for the terms of the ATT&CK data.
+The code is under the MIT License (`LICENSE`). ATT&CK data and text derived from it are not covered by it; see `NOTICE.md`.

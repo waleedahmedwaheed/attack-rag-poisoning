@@ -4,6 +4,7 @@
 !/.gitattributes
 !/README.md
 !/NOTICE.md
+!/LICENSE
 !/protocol_v2.md
 !/config.yaml
 !/config_v2.yaml
